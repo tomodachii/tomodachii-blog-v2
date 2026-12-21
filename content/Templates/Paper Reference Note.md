@@ -7,7 +7,12 @@ source_type: {{itemType}}
 citekey: {{citationKey}}
 title: "{{title}}"
 authors: [{{authors}}]
-year: {{date | format("YYYY")}} 
+year: {{date | format("YYYY")}}
+{% if itemType == "journalArticle" -%}
+journal: "{{publicationTitle}}"
+{% elif itemType == "conferencePaper" -%}
+proceedings: "{{proceedingsTitle}}"
+{% endif -%}
 DOI: {{DOI}}
 URL: {{url}}
 summary:

@@ -11,12 +11,20 @@ URL:
 summary:
 ---
 # Abstract / Intro
-
+# Contents
+```dataview
+TABLE summary AS "Summary"
+FROM "000 Zettelkasten"
+WHERE (
+    part_of = this.file.link
+    OR contains(source, this.file.link)
+)
+AND source_type = "lectureNote"
+SORT file.cday ASC
+```
 # Objectives / Purpose 
 
-# Methods 
-
-# Results 
+# Readings 
 
 # Discussion / Conclusion 
 

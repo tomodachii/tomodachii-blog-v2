@@ -2,6 +2,7 @@
 tags: []
 date_created: {{date:YYYY-MM-DD}} {{time:HH:mm}}
 status: MOC
+aliases: []
 ---
 
 _This MOC is meant to encompass a topic of interst for your work. An example could be "Fracture Non-Unions MOC". This acts as a hub for important information relevant to that topic. It's meant more as a drafting hub of ideas for what you need to know to understand the topic as well._

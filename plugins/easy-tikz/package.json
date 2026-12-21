@@ -1,0 +1,16 @@
+{
+  "name": "quartz-easy-tikz",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "easy-tikz",
+    "category": "transformer",
+    "quartzVersion": ">=5.1.0",
+    "defaultOrder": 15
+  }
+}

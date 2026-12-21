@@ -2,6 +2,9 @@
 tags: []
 date_created: {{date:YYYY-MM-DD}} {{time:HH:mm}}
 status: draft
+type:
+MOC: []
+summary:
 ---
 
 _This could be a craft, an unfinished work but it must be yours_

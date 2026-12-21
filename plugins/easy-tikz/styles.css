@@ -1,0 +1,91 @@
+/* Supply the theme variables used by the upstream chart engine. */
+body {
+  --text-normal: var(--dark);
+  --text-muted: var(--darkgray);
+  --background-primary: var(--light);
+  --background-modifier-border: var(--lightgray);
+  --font-text: var(--bodyFont);
+}
+.easy-tikz-chart {
+  max-width: 100%;
+  margin: 1.2rem auto;
+}
+.easy-tikz-chart[data-align="left"] {
+  margin-left: 0;
+}
+.easy-tikz-chart[data-align="right"] {
+  margin-right: 0;
+}
+.easy-tikz-plot > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.easy-tikz-controls {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+}
+.easy-tikz-slider {
+  display: grid;
+  grid-template-columns: minmax(2.5rem, auto) minmax(0, 1fr) 4rem;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+.easy-tikz-slider input {
+  width: 100%;
+  min-width: 0;
+  accent-color: var(--secondary);
+}
+.easy-tikz-slider output {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.easy-tikz-reset {
+  justify-self: end;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  color: var(--darkgray);
+  background: var(--light);
+  padding: 0.25rem 0.75rem;
+  cursor: pointer;
+}
+.easy-tikz-status {
+  color: var(--darkgray);
+  font-size: 0.82rem;
+}
+.easy-tikz-status:empty {
+  display: none;
+}
+.easy-tikz-source[hidden] {
+  display: none;
+}
+.easy-tikz-3d {
+  touch-action: none;
+  cursor: grab;
+}
+.easy-tikz-3d:active {
+  cursor: grabbing;
+}
+.easy-tikz-chart .tikz-3d-root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.easy-tikz-chart .tikz-3d-svg {
+  display: none;
+}
+.easy-tikz-chart .tikz-3d-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.easy-tikz-measure-host {
+  position: fixed;
+  left: -99999px;
+  top: -99999px;
+  visibility: hidden;
+  pointer-events: none;
+}
